@@ -1,0 +1,72 @@
+Implement this story in our game. First check the codebase and list
+which required mechanics exist and which are missing. Then build a
+data-driven mission system (steps, story flags, sleep to advance the
+day, saving) with the opening and fuel day. Test it. Then add one
+phase at a time, keeping the game playable and committing after each.
+Reuse existing systems and assets, use simple placeholders where
+needed, original music only, and no real propaganda. At the end, tell
+me what works, what is placeholder and what you couldn't test.
+
+STORY: Deir ez-Zor, 2014-2019. Yazid, 20, a student, lives with his
+mom, brothers and grandparents. The nasheeds pull him in and he
+believes at first.
+
+OPENING
+- On first launch, the fighters call and ask if he is Adam's brother
+  Yazid. He says yes.
+- Adam wasn't involved with them. Police shot him by mistake and the
+  fighters took him to hospital.
+- Yazid visits him. Adam asks for medkits from the gun store.
+- Yazid meets Abdul Rahman, who draws him into their circle. They
+  introduce themselves. Day ends.
+- Side missions happen around the story.
+
+FUEL DAY
+- Abdul Rahman calls: out of fuel, gives his location. Bring it.
+- He drives Yazid home in his fighter car, their music on the radio,
+  and asks about his life. Yazid says he's working, trying to make
+  some bread. He offers help.
+
+BACKUP CALLS (from fuel day until the twist)
+- Yazid can call Abdul Rahman and other fighters he has met for
+  backup, especially when in trouble with police.
+- Example: during a police chase, one of them hacks the police
+  system and the chase stops.
+- At the twist, backup is disabled for good.
+
+PHASE 1: helping him only, not the group
+- Buy him armor for money.
+- Tow their military cars to the garage and fix them; he takes them
+  back.
+- If Yazid shoots them, they don't shoot back unless he kills one.
+
+PHASE 2: working for them (their operations and fictional
+propaganda, killing cops and people)
+- Sneak into the police station, steal a cop car, deliver it, get
+  paid.
+- Help raid the oil site.
+
+PHASE 3: the twist
+- A local imam is detained after a Friday sermon warning against
+  takfir and shedding Muslim blood.
+- Yazid buys a top-up PIN (or uses the café), searches the phrase
+  with the phone fullscreen, and learns the imam was citing
+  mainstream Sunni law and the 2014 scholars' refutation, not
+  Western propaganda.
+- Soon after, he sees fighter cells turn on each other and a
+  commander purged as an "apostate" by a more extreme faction. It
+  clicks: unchecked takfir turns inward.
+
+PHASE 4
+- All the fighters are now enemies, including former contacts. Fight
+  them everywhere until they're gone from the city for good. Take
+  their places, gain RPGs and power. Not loyalty, power.
+
+PHASE 5
+- Fight Bashar al-Assad's government and police. Ending undecided:
+  leave it open.
+
+PACING: no time limit. The next story call comes after one or two
+missions and sleep. Days: opening and phase 1 3-5, phase 2 7-10,
+twist 1, phase 4 5-8, phase 5 5-10. Jump dates between phases with
+title cards to cover 2014-2019.
