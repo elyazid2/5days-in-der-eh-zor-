@@ -1,0 +1,21 @@
+We're continuing our game (صدر حالي ستان): dark, serious tone, set in a made-up country. Read the existing code first, reuse the current systems (days, money, house, missions), and don't break existing features.
+
+
+
+Add Salma (سلمى), my neighbor, an adult widow raising her young son. Her story unfolds over the in-game days.
+
+- Around day 3 or 4 she tells me her husband died and asks for money. I can give it.
+
+- Later , the landlord throws her out for not paying rent. She and her son move into a separate bedroom in my house.
+
+- A slow romance develops, and she asks if I want to marry her. I can accept, or decline because I'm not ready for the responsibility and my life is full of trouble. Declining doesn't turn her against me.
+
+- If we marry, the two adult bedrooms merge into one shared bed  , and her son will go to his grandma house. I see her cooking, doing things around the house and greeting me.
+
+- Sometimes, when I'm not on a mission, she asks me to bring food home.
+
+- Reuse the stripper's body model, but give her modest clothes and a hijab in top.
+
+- She knows I've brought strippers home, and says she can dance for me too, but only after marriage. It's her choice, in private with the son never present
+
+- Add a flag HIDE_ADULT_SCENES that I can edit in code (reuse it if it exists). true = hide every clickable option that triggers a dance scene, both the strippers' and Salma's. false = they appear. Don't delete anything. Marriage and the rest of her story always stay visible.
